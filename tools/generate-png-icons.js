@@ -34,13 +34,13 @@ function makeChunk(type, data) {
 
 function createStroopIconPNG(size) {
   const raw = Buffer.alloc(size * (1 + size * 4));
-  const bgR = 217, bgG = 119, bgB = 6; // #D97706 Amber
-  const cardR = 251, cardG = 247, cardB = 238; // #FBF7EE Warm Sepia
+  const bgR = 95, bgG = 116, bgB = 100;   // #5F7464 OT Elaine Sage Dark
+  const cardR = 246, cardG = 245, cardB = 242; // #F6F5F2 OT Elaine Mist
 
   const dots = [
-    { cx: size * 0.34, cy: size * 0.5, r: size * 0.08, rgb: [239, 68, 68] },   // Red
-    { cx: size * 0.50, cy: size * 0.5, r: size * 0.08, rgb: [59, 130, 246] },  // Blue
-    { cx: size * 0.66, cy: size * 0.5, r: size * 0.08, rgb: [16, 185, 129] }   // Green
+    { cx: size * 0.34, cy: size * 0.5, r: size * 0.08, rgb: [200, 75, 60] },   // Red
+    { cx: size * 0.50, cy: size * 0.5, r: size * 0.08, rgb: [47, 107, 158] },  // Blue
+    { cx: size * 0.66, cy: size * 0.5, r: size * 0.08, rgb: [59, 122, 87] }    // Green
   ];
 
   const margin = size * 0.14;
