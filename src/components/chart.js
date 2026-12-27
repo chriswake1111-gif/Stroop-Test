@@ -85,27 +85,27 @@ export class TrendChart {
       return { x, y, val: d.stroopDelta };
     });
 
-    // 1. 繪製 Stroop Delta 虛域折線 (紫色/橙色)
-    this.drawLine(ctx, pointsDelta, '#8B5CF6', [4, 4]);
+    // 1. 繪製 Stroop Delta 虛線 (陶土紅)
+    this.drawLine(ctx, pointsDelta, '#C87D65', [4, 4]);
 
-    // 2. 繪製 平均 RT 實線 (藍色)
-    this.drawLine(ctx, pointsRT, '#3B82F6', []);
+    // 2. 繪製 平均 RT 實線 (鼠尾草深綠)
+    this.drawLine(ctx, pointsRT, '#5F7464', []);
 
     // 3. 圖例
     ctx.font = '11px sans-serif';
     ctx.textAlign = 'left';
 
     // RT 圖例
-    ctx.fillStyle = '#3B82F6';
+    ctx.fillStyle = '#5F7464';
     ctx.fillRect(padding.left, 8, 12, 12);
     ctx.fillStyle = textColor;
     ctx.fillText('平均反應時間 (RT)', padding.left + 18, 18);
 
     // Delta 圖例
-    ctx.fillStyle = '#8B5CF6';
+    ctx.fillStyle = '#C87D65';
     ctx.fillRect(padding.left + 140, 8, 12, 12);
     ctx.fillStyle = textColor;
-    ctx.fillText('Stroop 干擾值 (Delta)', padding.left + 158, 18);
+    ctx.fillText('干擾差值 (Delta)', padding.left + 158, 18);
   }
 
   static drawLine(ctx, points, color, dashPattern = []) {

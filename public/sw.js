@@ -3,7 +3,7 @@
  * 支援生產環境打包資產自動快取與全離線遊玩
  */
 
-const CACHE_NAME = 'stroop-pwa-v3';
+const CACHE_NAME = 'stroop-pwa-v4';
 const CORE_SHELL = [
   './',
   './index.html',

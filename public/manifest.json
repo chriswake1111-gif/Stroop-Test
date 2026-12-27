@@ -1,13 +1,13 @@
 {
-  "name": "斯特魯普專注挑戰 | Stroop Test PWA",
-  "short_name": "Stroop Test",
-  "description": "鍛鍊大腦前額葉抑制控制與認知切換能力之 Local-First 護眼專注力 PWA",
+  "name": "斯特魯普專注挑戰 | OT Elaine 生活數位工具",
+  "short_name": "Stroop 專注挑戰",
+  "description": "OT Elaine 全齡職能治療生活解方 — 免登入隨開即用的日常專注力練習工具",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#FBF7EE",
-  "theme_color": "#D97706",
+  "background_color": "#F6F5F2",
+  "theme_color": "#5F7464",
   "categories": ["education", "health", "games"],
   "icons": [
     {

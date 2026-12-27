@@ -1,42 +1,38 @@
-/* Main CSS Reset & Theme Tokens */
+/* OT Elaine Brand Design System Tokens & Reset */
 
 :root {
-  /* Warm Sepia Theme (Default Eye-Protection) */
-  --bg-color: #FBF7EE;
-  --card-bg: #FFFFFF;
-  --card-border: #E8E2D5;
-  --text-color: #2D3748;
-  --text-muted: #718096;
-  --primary: #D97706;
-  --primary-hover: #B45309;
-  --accent: #3B82F6;
-  --success: #10B981;
-  --danger: #EF4444;
-  --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.03);
+  /* OT Elaine Liminal Organic-Editorial Calm Tokens */
+  --bg-mist: #F6F5F2;
+  --bg-parchment: #EFECE6;
+  --bg-elevated: rgba(255, 255, 255, 0.78);
+  --footer-bg: #2C3A30;
+  --ink-primary: #1E242B;
+  --ink-secondary: #4A5550;
+  --ink-muted: #64706C;
+  --border-hairline: rgba(30, 36, 43, 0.12);
+  --sage-dark: #5F7464;
+  --sage-dark-hover: #4D6052;
+  --sage-primary: #A4B494;
+  --amber-glow: #D99B66;
+  --terracotta: #C87D65;
+  --ease-liminal: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Semantic Aliases (Track 2 Backward-Compatible Token Mapping) */
+  --bg-color: var(--bg-mist);
+  --card-bg: var(--bg-elevated);
+  --card-border: var(--border-hairline);
+  --text-color: var(--ink-primary);
+  --text-muted: var(--ink-muted);
+  --primary: var(--sage-dark);
+  --primary-hover: var(--sage-dark-hover);
+  --accent: #2B5B84;
+  --success: #2E6F4E;
+  --danger: #B43C2F;
+  --shadow: 0 10px 28px -8px rgba(30, 36, 43, 0.08), 0 4px 12px -4px rgba(30, 36, 43, 0.04);
   --radius: 16px;
-  --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-}
-
-[data-theme="dark"] {
-  --bg-color: #0F172A;
-  --card-bg: #1E293B;
-  --card-border: #334155;
-  --text-color: #F8FAFC;
-  --text-muted: #94A3B8;
-  --primary: #F59E0B;
-  --primary-hover: #D97706;
-  --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.4);
-}
-
-[data-theme="light"] {
-  --bg-color: #F8FAFC;
-  --card-bg: #FFFFFF;
-  --card-border: #E2E8F0;
-  --text-color: #0F172A;
-  --text-muted: #64748B;
-  --primary: #2563EB;
-  --primary-hover: #1D4ED8;
-  --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.08);
+  --font-family: 'Inter', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif;
+  --font-serif: 'Cormorant Garamond', 'Noto Serif TC', Georgia, serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
 * {
@@ -49,15 +45,18 @@
 }
 
 body {
-  background-color: var(--bg-color);
-  color: var(--text-color);
+  background-color: var(--bg-mist);
+  background-image:
+    radial-gradient(circle at 12% 10%, rgba(164, 180, 148, 0.22) 0%, transparent 45%),
+    radial-gradient(circle at 88% 82%, rgba(217, 155, 102, 0.10) 0%, transparent 45%);
+  color: var(--ink-primary);
   font-family: var(--font-family);
+  line-height: 1.5;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
-  transition: background-color 0.3s ease, color 0.3s ease;
   overflow-x: hidden;
 }
 

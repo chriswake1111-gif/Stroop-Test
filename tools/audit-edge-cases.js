@@ -111,7 +111,7 @@ const allWrongRecords = Array.from({ length: 6 }, () => ({
   rt: 400
 }));
 const allWrongStats = StatsCalculator.calculateSessionStats(allWrongRecords);
-assert(allWrongStats.accuracy === 0 && allWrongStats.badge?.title === '再接再厲', '0% 正確率時給予鼓勵獎牌而非「冷靜大腦」');
+assert(allWrongStats.accuracy === 0 && allWrongStats.badge?.title === '放慢步調試試', '0% 正確率時給予去責備鼓勵提示而非「從容應對」');
 
 console.log(`\n🏁 審計完成! 成功通過 ${passedTests} 項測試, 失敗 ${failedTests} 項。`);
 

@@ -22,7 +22,6 @@ class StroopApp {
     this.modalManager = new ModalManager(document.getElementById('modal-container'));
 
     this.currentMode = this.storage.settings.mode || 'ink-color';
-    this.currentTheme = this.storage.settings.theme || 'warm-sepia';
 
     this.audio.setEnabled(this.storage.settings.sound !== false);
     this.haptics.setEnabled(this.storage.settings.vibrate !== false);
@@ -41,7 +40,6 @@ class StroopApp {
     this.playStartTime = null;
 
     this.initDOM();
-    this.applyTheme(this.currentTheme);
     this.setMode(this.currentMode);
     this.renderButtons();
     this.updateWarmupBadge();
@@ -91,13 +89,6 @@ class StroopApp {
       installBtn.style.display = 'none';
     });
 
-    // Theme Button
-    document.getElementById('btn-toggle-theme')?.addEventListener('click', () => {
-      const themes = ['warm-sepia', 'dark', 'light'];
-      const nextIdx = (themes.indexOf(this.currentTheme) + 1) % themes.length;
-      this.applyTheme(themes[nextIdx]);
-    });
-
     // Stats Button
     document.getElementById('btn-toggle-stats')?.addEventListener('click', () => {
       this.openStatsDrawer();
@@ -130,12 +121,6 @@ class StroopApp {
     } else {
       banner.textContent = '雙重切換：依上方提示選擇目標';
     }
-  }
-
-  applyTheme(theme) {
-    this.currentTheme = theme;
-    document.documentElement.setAttribute('data-theme', theme);
-    StorageService.saveSettings({ theme });
   }
 
   renderButtons() {

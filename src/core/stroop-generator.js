@@ -4,11 +4,11 @@
  */
 
 export const COLOR_PALETTE = [
-  { id: 'red', name: '紅', hex: '#EF4444', btnHex: '#B91C1C' },
-  { id: 'blue', name: '藍', hex: '#3B82F6', btnHex: '#1D4ED8' },
-  { id: 'green', name: '綠', hex: '#10B981', btnHex: '#047857' },
-  { id: 'yellow', name: '黃', hex: '#D97706', btnHex: '#B45309' },
-  { id: 'purple', name: '紫', hex: '#8B5CF6', btnHex: '#6D28D9' }
+  { id: 'red', name: '紅', hex: '#C84B3C', btnHex: '#B43C2F' },
+  { id: 'blue', name: '藍', hex: '#2F6B9E', btnHex: '#2B5B84' },
+  { id: 'green', name: '綠', hex: '#3B7A57', btnHex: '#336B4D' },
+  { id: 'yellow', name: '黃', hex: '#B4690E', btnHex: '#9A5B06' },
+  { id: 'purple', name: '紫', hex: '#765898', btnHex: '#634882' }
 ];
 
 export class StroopGenerator {

@@ -68,24 +68,24 @@ export class StatsCalculator {
    * 依據表現頒發成就獎牌
    */
   static evaluateBadge({ accuracy, avgRT, stroopDelta, total }) {
-    if (total < 5) return { title: '暖身完成', iconName: 'sparkles', desc: '成功踏出第一步！' };
+    if (total < 5) return { title: '暖身完成', iconName: 'sparkles', desc: '剛開始練習也很棒，可依照自己的步調慢慢進入狀態。' };
 
     if (accuracy < 50 || avgRT <= 0) {
-      return { title: '再接再厲', iconName: 'award', desc: '放慢節奏確認色彩與規則，準確率會快速提升！' };
+      return { title: '放慢步調試試', iconName: 'award', desc: '容易被文字意義帶走是很常見的反應；試著先看清楚顏色再動手，會穩很多。' };
     }
     if (accuracy >= 95 && avgRT <= 450 && stroopDelta <= 50) {
-      return { title: '抗干擾大師', iconName: 'crown', desc: '反應敏捷且幾乎不受文字色彩干擾！' };
+      return { title: '抗干擾大師', iconName: 'crown', desc: '今天在干擾中依然能穩住判斷節奏，表現非常流暢。' };
     }
     if (avgRT <= 420 && accuracy >= 80) {
-      return { title: '超音速反應', iconName: 'zap', desc: '平均反應時間小於 420ms！' };
+      return { title: '節奏明快', iconName: 'zap', desc: '反應節奏相當輕快，且同時保有穩定的準確率。' };
     }
     if (accuracy >= 95) {
-      return { title: '專注絕佳', iconName: 'target', desc: '正確率高達 95% 以上！' };
+      return { title: '專注穩定', iconName: 'target', desc: '正確率達 95% 以上，能先確認規則再確實作答。' };
     }
     if (accuracy >= 80 && stroopDelta <= 60 && stroopDelta >= 0) {
-      return { title: '冷靜專注', iconName: 'award', desc: '展現穩定的專注力與抗干擾節奏！' };
+      return { title: '從容應對', iconName: 'award', desc: '面對文字與顏色的衝突時，依然能穩住自己的步調。' };
     }
 
-    return { title: '持續進步中', iconName: 'sparkles', desc: '每天短時練習，專注狀態更穩定！' };
+    return { title: '持續累積中', iconName: 'sparkles', desc: '每次短時練習都在幫自己熟悉節奏，若感到吃力可調少時間或分段休息。' };
   }
 }

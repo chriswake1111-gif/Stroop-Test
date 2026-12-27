@@ -27,7 +27,7 @@ export class ModalManager {
               <div class="stat-box highlight">
                 <span class="stat-label">Stroop 干擾差值</span>
                 <span class="stat-value ${stroopDelta <= 60 ? 'good' : 'warning'}">${stroopDelta} <small>ms</small></span>
-                <span class="stat-sub">越低代表越不受干擾</span>
+                <span class="stat-sub">面對文字干擾時多花的時間</span>
               </div>
               <div class="stat-box">
                 <span class="stat-label">平均反應時間</span>
@@ -47,9 +47,9 @@ export class ModalManager {
             </div>
 
             <div class="badge-desc-box">
-              <p><strong>專注小觀察：</strong> ${badge ? badge.desc : '持續維持專注練習節奏！'}</p>
+              <p><strong>專注小觀察：</strong> ${badge ? badge.desc : '持續維持日常練習節奏！'}</p>
             </div>
-            <p class="disclaimer-note">僅供日常專注練習參考，非醫療或臨床診斷。</p>
+            <p class="disclaimer-note">僅供日常練習與自我檢視參考，非醫療診斷依據。</p>
           </div>
 
           <div class="modal-footer">
